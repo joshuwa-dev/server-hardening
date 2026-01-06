@@ -180,3 +180,7 @@ This script modifies critical system security settings. Always:
 ---
 
 **Hardening your server shouldn't be hard. This script makes it easy.** 🚀🔒
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Bash](https://img.shields.io/badge/Shell-Bash-green.svg)
+![Ubuntu](https://img.shields.io/badge/OS-Ubuntu-E95420.svg)
