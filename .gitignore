@@ -1,0 +1,42 @@
+# Log files
+*.log
+*.log.*
+
+# Backup files
+*.backup
+*.backup-*
+*.bak
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Test artifacts
+test-results/
+test-output/
+
+# Config files with sensitive data
+config.local
+*.secret
+*.private
+
+# SSH keys (never commit these!)
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+*.pem
+*.key

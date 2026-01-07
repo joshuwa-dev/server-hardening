@@ -1,8 +1,13 @@
-# Ubuntu Server Hardening Script
+# 🛡️ Ubuntu Server Hardening Script
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Bash](https://img.shields.io/badge/Shell-Bash-green.svg)](https://www.gnu.org/software/bash/)
+[![Ubuntu](https://img.shields.io/badge/OS-Ubuntu-E95420.svg)](https://ubuntu.com/)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 **Automated security hardening for fresh Ubuntu servers**
 
-A comprehensive, beginner-friendly bash script that automates common security hardening steps for Ubuntu servers.
+A comprehensive, beginner-friendly bash script that automates critical security hardening steps for Ubuntu servers. Born from real-world experience securing production systems.
 
 ## 🔒 What This Script Does
 
